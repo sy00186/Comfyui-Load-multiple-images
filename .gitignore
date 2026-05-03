@@ -1,0 +1,7 @@
+target/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+vates_core.*.so
+vates_core.*.pyd
